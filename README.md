@@ -64,5 +64,161 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HelpRange is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://www.helprange.com/
+HelpRange provides a virtual data room platform for small deals, M&A, and fundraising. It enables secure document sharing with features like expiring links, watermarks, AI‑assisted redaction, and detailed analytics on document engagement. Users can create self‑destructing PDFs, track reads, and integrate with tools such as Zapier, Make, and n8n. The service offers both free tools and paid plans, with a focus on privacy and compliance, operating from Poland (EU).
+
+**Areas:** Company · VirtualDataRoom · DocumentSharing · SecureCollaboration · AI
+
+## HelpRange on APIs.io
+
+Everything profiled for HelpRange is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/helprange-com/](https://apis.io/providers/helprange-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [HelpRange REST API v2](https://apis.io/apis/helprange-com/helprange-rest-api-v2/) — REST API for document uploads, data rooms, analytics, and MCP integration.
+- [HelpRange Account API](https://apis.io/apis/helprange-com/helprange-com-account-api/) — Who is connected, the plan and its limits.
+- [HelpRange Activity API](https://apis.io/apis/helprange-com/helprange-com-activity-api/) — The team activity feed.
+- [HelpRange Data rooms API](https://apis.io/apis/helprange-com/helprange-com-data-rooms-api/) — Data rooms, their index, guests, folders, documents, Q&A and request lists.
+- [HelpRange Documents API](https://apis.io/apis/helprange-com/helprange-com-documents-api/) — Uploads, documents, statistics and share links.
+- [HelpRange Folders API](https://apis.io/apis/helprange-com/helprange-com-folders-api/) — Folders and their subfolders.
+- [HelpRange Lead forms API](https://apis.io/apis/helprange-com/helprange-com-lead-forms-api/) — Lead magnet / gate forms.
+- [HelpRange Offers API](https://apis.io/apis/helprange-com/helprange-com-offers-api/) — Offers were retired on 19 December 2026. Read-only: offers made before that day; writes answer 410 Gone.
+- [HelpRange Store API](https://apis.io/apis/helprange-com/helprange-com-store-api/) — Store sales.
+- [HelpRange Triggers API](https://apis.io/apis/helprange-com/helprange-com-triggers-api/) — Polling triggers for Zapier, Make and n8n: newest first, each item with a stable id.
+- [HelpRange v1 (legacy) API](https://apis.io/apis/helprange-com/helprange-com-v1-legacy-api/) — The original /public-api endpoints. They keep working; new integrations should use REST API v2.
+- [HelpRange Webhook endpoints API](https://apis.io/apis/helprange-com/helprange-com-webhook-endpoints-api/) — Manage the team's webhook endpoint: create, change, rotate the signing secret, delivery log, redeliver, test (scope webhooks:manage, administrators, live keys).
+- [HelpRange Webhooks API](https://apis.io/apis/helprange-com/helprange-com-webhooks-api/) — Events HelpRange POSTs to your endpoint (Settings → Integrations).
+- [HelpRange E Signature API](https://apis.io/apis/helprange-com/helprange-com-esignature-api/) — Send documents for e-signature, follow them and download the signed PDF.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Helprange Com Webhooks](https://apis.io/asyncapis/helprange-com/helprange-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [HelpRange Agentic Access](https://apis.io/agentic-access/helprange-com/helprange-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Helprange Com Context](https://apis.io/jsonld/helprange-com/helprange-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HelpRange API Rules](https://apis.io/rules/helprange-com/helprange-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [HelpRange Authentication](https://apis.io/security/helprange-com/helprange-com-authentication/)
+- [HelpRange Domain Security](https://apis.io/security/helprange-com/helprange-com-domain-security/)
+- [HelpRange Vulnerability Disclosure](https://apis.io/security/helprange-com/helprange-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [HelpRange Scopes](https://apis.io/scopes/helprange-com/helprange-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [HelpRange Plans Pricing](https://apis.io/plans/helprange-com/helprange-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.helprange.com/)
+- [Documentation](https://www.helprange.com/developers/api)
+- [Getting started](https://www.helprange.com/developers/api/get-me)
+- [API reference](https://www.helprange.com/developers/api)
+- [Pricing](https://www.helprange.com/pricing)
+- [Support](https://www.helprange.com/help)
+- [Changelog](https://www.helprange.com/changelog)
+- [Blog](https://www.helprange.com/blog)
+- [Security](https://www.helprange.com/security)
+- [Terms of service](https://www.helprange.com/terms)
+- [Privacy policy](https://www.helprange.com/gdpr)
+- [GitHub](https://github.com/HelpRange)
+- [Status](https://www.helprange.com/status)
+
+## API Evangelist rating
+
+**Kin Score 70.5** — exemplar · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 67.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 69.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 65.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 38.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/helprange-com/](https://apis.io/providers/helprange-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for HelpRange: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/helprange-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
